@@ -28,7 +28,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "9b243662ff98d392bc0a95b865a554583d71be75",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
         "ref": "main"
       }
     },
@@ -40,7 +40,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "9b243662ff98d392bc0a95b865a554583d71be75",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
         "ref": "main"
       }
     },
@@ -111,20 +111,20 @@
           "impeccable-manual-edit-applier.md",
           "impeccable-motion-reviewer.md"
         ],
-        "hash": "sha256:a02613eaa11edcde1646eea7af94e23c150cfe255f86e4f7ffe5560056e36f91",
+        "hash": "sha256:64e11d2a7bcb42bb9546c4f4e19717fd42f2c27d029a40769a835d362f278dbd",
         "include": [
           "impeccable-*.md"
         ],
         "path": ".claude/agents"
       },
-      "hash": "sha256:58e6f2ba074cb6bc2df530ffc2c615c19ea160d637ad12be3dc88ee34a3e649d",
+      "hash": "sha256:555c2adb6726dabef2a38470e706f3269340e8de3a462c1a3265d159a38b1325",
       "origin": {
         "path": ".claude/skills/impeccable",
         "ref": "main",
         "repo": "pbakaus/impeccable"
       },
       "pin": {
-        "commit": "d41d9860b0094dcb68030657da63461212835aaa",
+        "commit": "f203ac0b2912b3ae147bc1a6a2c82ddb940d2e3e",
         "ref": "main"
       }
     },
@@ -148,7 +148,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "9b243662ff98d392bc0a95b865a554583d71be75",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
         "ref": "main"
       }
     },
@@ -232,7 +232,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "9b243662ff98d392bc0a95b865a554583d71be75",
+        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
         "ref": "main"
       }
     },
