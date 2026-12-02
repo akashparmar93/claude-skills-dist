@@ -117,14 +117,14 @@
         ],
         "path": ".claude/agents"
       },
-      "hash": "sha256:555c2adb6726dabef2a38470e706f3269340e8de3a462c1a3265d159a38b1325",
+      "hash": "sha256:f43794df86281e77da000e6775982a49292b7d03e8fa191cdc41a1a1a627a0a0",
       "origin": {
         "path": ".claude/skills/impeccable",
         "ref": "main",
         "repo": "pbakaus/impeccable"
       },
       "pin": {
-        "commit": "f203ac0b2912b3ae147bc1a6a2c82ddb940d2e3e",
+        "commit": "b5394650b94dbf5e6d03baa8765070bff6aa8d86",
         "ref": "main"
       }
     },
