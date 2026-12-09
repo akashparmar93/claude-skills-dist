@@ -28,7 +28,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+        "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
         "ref": "main"
       }
     },
@@ -40,7 +40,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+        "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
         "ref": "main"
       }
     },
@@ -117,14 +117,14 @@
         ],
         "path": ".claude/agents"
       },
-      "hash": "sha256:f43794df86281e77da000e6775982a49292b7d03e8fa191cdc41a1a1a627a0a0",
+      "hash": "sha256:77fb92e09a4a00ab72a062e37f117a5a97b2f0be3b82fbfc1e88f80255e49604",
       "origin": {
         "path": ".claude/skills/impeccable",
         "ref": "main",
         "repo": "pbakaus/impeccable"
       },
       "pin": {
-        "commit": "b5394650b94dbf5e6d03baa8765070bff6aa8d86",
+        "commit": "446a8aa66ce04ca9cfc5290c8b6352507cb57942",
         "ref": "main"
       }
     },
@@ -148,7 +148,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+        "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
         "ref": "main"
       }
     },
@@ -232,7 +232,7 @@
         "repo": "JuliusBrussee/caveman"
       },
       "pin": {
-        "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
+        "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
         "ref": "main"
       }
     },
