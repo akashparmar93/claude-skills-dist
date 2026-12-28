@@ -60,6 +60,8 @@ engineering tasks described above, not questions or quick lookups.
 - If a skill's guidance conflicts with an instruction I have given directly in
   conversation, my instruction wins — tell me about the conflict rather than
   silently picking one.
+- When I ask for a handover, that is my go-ahead to commit, merge to `main`,
+  push `main` and delete the merged branch, without asking again.
 - Use `caveman` only when I name it (`/caveman`, "caveman mode"). If I say "be
   brief" or "less tokens", keep that reply short in normal prose.
 - During long work, including when a skill is executing a plan, tell me in a
