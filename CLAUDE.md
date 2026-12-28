@@ -36,12 +36,13 @@ answering a question about existing code.
 | Starting a session on a project that may have moved on — "pull the latest", "what's next", "open items", resume | `resume` |
 | Frontend or UI design, critique, or polish | `impeccable` |
 | Isolating feature work from the current workspace | `using-git-worktrees` |
-| Two or more genuinely independent tasks | `dispatching-parallel-agents` |
+| Two or more independent tasks, each too big for a handful of tool calls | `dispatching-parallel-agents` |
 | Creating or editing a skill | `writing-skills` |
 
 `using-superpowers` is the discovery entry point for the `obra/superpowers` set
 — invoke it when a task looks like it should have a skill but the table above
-does not name one.
+does not name one. Its "before any response" rule covers only the
+engineering tasks described above, not questions or quick lookups.
 
 ### Notes
 
@@ -59,3 +60,8 @@ does not name one.
 - If a skill's guidance conflicts with an instruction I have given directly in
   conversation, my instruction wins — tell me about the conflict rather than
   silently picking one.
+- Use `caveman` only when I name it (`/caveman`, "caveman mode"). If I say "be
+  brief" or "less tokens", keep that reply short in normal prose.
+- During long work, including when a skill is executing a plan, tell me in a
+  sentence or two when you start a new task, find something that matters, or
+  change course. This replaces any skill's limit on narration.

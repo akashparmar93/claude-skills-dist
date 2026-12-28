@@ -25,7 +25,7 @@ Write the brief into a single short paragraph you will paste into every council 
 
 ## Step 2: Convene the council (5 agents, in parallel)
 
-Spin up **all five agents in parallel in a single message** (one Task call each, `subagent_type: general-purpose`). Paste the same brief into each, then give each its persona mandate below.
+Spin up **all five agents in parallel in a single message** (one `Agent` call each, `subagent_type: general-purpose`). Paste the same brief into each, then give each its persona mandate below.
 
 Each council member must return: a one-line stance, their 3-5 sharpest points, the single most important thing the user must hear, and a 1-10 score on their own dimension (1 = walk away, 10 = no-brainer).
 

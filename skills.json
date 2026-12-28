@@ -9,14 +9,14 @@
   },
   "skills": {
     "brainstorming": {
-      "hash": "sha256:e4bb93254e14486d0a543ff86ca65b4531a7f7cb406fd60fc96dc481952ec6a2",
+      "hash": "sha256:d931e6f2a04ba8080f63fc0f4dd028d49025136f69a6ebdc7143a87cf2264fd3",
       "origin": {
         "path": "skills/brainstorming",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
@@ -70,36 +70,36 @@
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "executing-plans": {
-      "hash": "sha256:165ceffeceac8d32e818120cd2f7ab4986d255433ed36ea5d6da56e7cc004989",
+      "hash": "sha256:cbd216aff16fdb5e8409586d6a5ebc4079c8c40ddb144602ce924d123c3c702e",
       "origin": {
         "path": "skills/executing-plans",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "finishing-a-development-branch": {
-      "hash": "sha256:1da9182001d887c0fb8c62aeee35c8f65b438b32a30b79104baedcca9e0ebef6",
+      "hash": "sha256:fe5f3d3ca3e5deb812b6561c99680e4767b89df4d153f948d0bdcb167cdc9158",
       "origin": {
         "path": "skills/finishing-a-development-branch",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "handover": {
-      "hash": "sha256:cbdce68b6c07fa265d1aea64675c9c838d7ed60ee7b5d77ff7772448212eb828",
+      "hash": "sha256:75869c715fa33d599dc1e60994335e042d24e0cbeaeac60c1c5733abf5a0b302",
       "origin": null
     },
     "impeccable": {
@@ -160,55 +160,55 @@
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "requesting-code-review": {
-      "hash": "sha256:da21da5cdf7894945c3990bdea317b1be4e2cf553831d22027558ca45a6cc45b",
+      "hash": "sha256:d82aa5f267ea89177072b869bec705de505c0da4e77b0dc63fccf2c78cea27dd",
       "origin": {
         "path": "skills/requesting-code-review",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "resume": {
-      "hash": "sha256:605b17beb3ef36c16d56ce2a01a99a7c1fcd12fc288150e49857133840ed12d5",
+      "hash": "sha256:4c8a4c2500d4d5e0040c426425362af137038dd8ee9af36b3ecbc5ba03b17fce",
       "origin": null
     },
     "roast": {
-      "hash": "sha256:7bded07c1ede43ce331ecece8ca6d26e5a873316f9beab4a426153bc3c07b605",
+      "hash": "sha256:f44a6c9f2f970d69b5b627c02118caa8c048dcef8f5b70742ec1d63b1ef85147",
       "origin": null
     },
     "security-review-checklist": {
-      "hash": "sha256:7611615d99e9717e5f3478155a342cdca92518c008ae0cd97f6984d78169d3ab",
+      "hash": "sha256:f3d7f5d6e3939936502d1d0724c75d50b32f8448751ed7664075eca1fc243bbf",
       "origin": null
     },
     "subagent-driven-development": {
-      "hash": "sha256:34eccdc358aa26f8671c71af54ad729ab709a2c41d4c9391e7903d1da3542d65",
+      "hash": "sha256:d209b2d848e402776d4544341c06aac07d171af79911eeed2068b2111a433d31",
       "origin": {
         "path": "skills/subagent-driven-development",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "systematic-debugging": {
-      "hash": "sha256:0c8a24ab45376f6fccf5162380a8f782f2bbca7dad8e7e0ddcae19c8d7259933",
+      "hash": "sha256:7367e2614a0ab0228a7718048ebf3faf7d94150249bd5d2dac4730ab7ba90a77",
       "origin": {
         "path": "skills/systematic-debugging",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
@@ -220,7 +220,7 @@
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
@@ -237,26 +237,26 @@
       }
     },
     "using-git-worktrees": {
-      "hash": "sha256:98dc7da4ead1fe3c523c7ac314082f1f85114ad5e6ec39d4426b4a7f76ed9d0c",
+      "hash": "sha256:c6afd0747e4e8545ec718e60717a9d5f6397b9356fe333381610837891aae93a",
       "origin": {
         "path": "skills/using-git-worktrees",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "using-superpowers": {
-      "hash": "sha256:bcdbc241f63b69c68e66b9168012dc703ef955ac381a955a72aa2c0f256495bc",
+      "hash": "sha256:35ef24c559fb730df6f8ffa139bb81969b6059c76423382c989651a26236c28f",
       "origin": {
         "path": "skills/using-superpowers",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
@@ -268,31 +268,31 @@
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "writing-plans": {
-      "hash": "sha256:b96f84fcdd4fc87bf3264e960e7a423bf6d3612e2b3355b4d6cd5f61ef7fe45d",
+      "hash": "sha256:0da342a77f570d0d12cce3f8e67a1dbc430c7810e7677afc9551103985796cb2",
       "origin": {
         "path": "skills/writing-plans",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     },
     "writing-skills": {
-      "hash": "sha256:9ca4cdbef07abe834a36aeed5434f0afed6d3679dab61041e0ba9cf9a99ea425",
+      "hash": "sha256:d1d81ffd3e0f4299b448aa6dd7b78be0467659d0d90d4c7d5c8df00f7db8750d",
       "origin": {
         "path": "skills/writing-skills",
         "ref": "main",
         "repo": "obra/superpowers"
       },
       "pin": {
-        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "ref": "main"
       }
     }
