@@ -338,20 +338,22 @@ catch (error) {
 
 #### Wallet Verification
 ```typescript
-import { verify } from '@solana/web3.js'
+import { PublicKey } from '@solana/web3.js'
+import nacl from 'tweetnacl'
 
-async function verifyWalletOwnership(
+// message must contain a single-use nonce your server issued,
+// or a captured signature can be replayed
+function verifyWalletOwnership(
   publicKey: string,
   signature: string,
   message: string
 ) {
   try {
-    const isValid = verify(
-      Buffer.from(message),
-      Buffer.from(signature, 'base64'),
-      Buffer.from(publicKey, 'base64')
+    return nacl.sign.detached.verify(
+      new TextEncoder().encode(message),
+      new Uint8Array(Buffer.from(signature, 'base64')),
+      new PublicKey(publicKey).toBytes() // addresses are base58
     )
-    return isValid
   } catch (error) {
     return false
   }
