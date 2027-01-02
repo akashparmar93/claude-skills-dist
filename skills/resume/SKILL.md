@@ -12,22 +12,42 @@ no other machine has seen. **Find out where you are and what is here, get
 current only by fast-forward, then report.** A resume does not reconcile
 history, resolve conflicts or edit the handover.
 
-## 1. Read everything in one round
+## 1. Fetch, then read everything in one round
 
-Send these together — one shell call or parallel calls, never one at a time:
+`git fetch` first, on its own: the handover is read as fetched, so an
+out-of-date local entry never is. Then send these together — one shell call
+or parallel calls, never one at a time:
 
 - `scutil --get ComputerName` (or `hostname`)
-- `git fetch`, then `git status`, `git log --branches --not --remotes`,
-  `git stash list`, `git branch -vv`, `git worktree list`
+- the git state, as counts:
+
+  ```bash
+  U=$(git rev-parse --abbrev-ref '@{u}' 2>/dev/null || echo origin/main)
+  git status -sb; git stash list; git worktree list
+  echo "incoming: $(git rev-list --count "HEAD..$U")"
+  git for-each-ref --format='%(refname:short)' refs/heads | while read -r b; do
+    n=$(git rev-list --count "$b" --not --remotes); [ "$n" = 0 ] || echo "$b: $n unpushed"
+  done
+  ```
+
+  The count is all the report needs for incoming commits and for a branch
+  checked out in another worktree. For any other branch it lists:
+  `git log --oneline -10 <branch> --not --remotes`.
 - `gh pr list` and `gh issue list`
 - from the handover file (`PROGRESS.md`, `OPEN.md` or `CLAUDE.md`,
-  whichever the project uses), never the whole file:
-  - the latest entry alone, by its heading range (`sed -n '/^## <its
-    heading>/,/^## /p' <file>`);
+  whichever the project uses), as `git show "${U}:<file>"`, never the whole
+  file. Keep the braces: zsh turns `$U:PROGRESS.md` into a path that fails.
+  - the latest entry alone, by its heading range (`git show "${U}:<file>" |
+    sed -n '/^## <its heading>/,/^## /p'`);
   - the Start here tiers' code blocks;
   - each pending list the file keeps outside its entries (a "Looks finished
     but is not", a "Next"), first lines of its items only. Read an item's
     full text only when the report or the next action needs it.
+
+  If this checkout has edits or unpushed commits to that file, read its local
+  latest entry too.
+- a `CLAUDE.md` that is not the handover file is in context already: read
+  `git diff HEAD "$U" -- CLAUDE.md`, not the file.
 
 Repeat the git reads for every repo the entry's Start here names.
 
